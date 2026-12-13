@@ -7,6 +7,7 @@ import { Reveal } from '../components/Reveal';
 import { SocialLinks } from '../components/SocialLinks';
 import { ArrowIcon, Blob, YouTubeIcon } from '../components/Icons';
 import { AuthorPortrait } from '../components/AuthorPortrait';
+import { Phrase } from '../components/Phrase';
 
 const [family, home, body, clothes] = books;
 const youtube = site.social.find((s) => s.id === 'youtube')!;
@@ -42,7 +43,7 @@ const pillars = [
   },
   {
     title: 'Little moments that add up',
-    text: 'A page at bedtime, a word while getting dressed. Small, cosy routines are how first words stick.',
+    text: 'A page at bedtime, a word while getting dressed. Small, cozy routines are how first words stick.',
     color: clothes.tint,
     accent: clothes.accent,
     ko: '매일',
@@ -57,10 +58,10 @@ export function Home() {
         <div className="container hero__grid">
           <div className="hero__copy">
             <p className="eyebrow">
-              <span lang="ko">가</span>
-              <span aria-hidden="true">·</span>
-              <span>A</span>
-              &ensp;Korean–English first words for toddlers
+              <span className="hero__eyebrow-mark">
+                <span lang="ko">가</span> <span aria-hidden="true">·</span> A
+              </span>
+              <span className="nowrap">Korean–English</span> first words for toddlers
             </p>
             <h1 className="hero__title">
               Little books.
@@ -68,8 +69,8 @@ export function Home() {
               <span className="hero__title-accent">Big connections.</span>
             </h1>
             <p className="hero__lede">
-              Help little learners discover Korean, celebrate their heritage and connect with the people they love, one page
-              at a time.
+              Help little learners discover Korean, celebrate their heritage and connect with the people they love,{' '}
+              <span className="nowrap">one page at a time.</span>
             </p>
             <div className="hero__actions">
               <Link to="/#books" className="btn btn--primary btn--lg">
@@ -163,7 +164,7 @@ export function Home() {
               <li>
                 <span className="steps__n" style={{ background: home.tint, color: '#2F7C7A' }}>2</span>
                 <div>
-                  <strong>Say it</strong> — the Korean word in big, friendly Hangul, with romanization underneath.
+                  <strong>Say it</strong> — the Korean word in big, friendly Hangul, with <span className="nowrap">romanization underneath</span>.
                 </div>
               </li>
               <li>
@@ -175,7 +176,7 @@ export function Home() {
               <li>
                 <span className="steps__n" style={{ background: clothes.tint, color: '#1F7593' }}>4</span>
                 <div>
-                  <strong>Hear it</strong> — scan the QR code inside each book for a Korean–English read-along video.
+                  <strong>Hear it</strong> — scan the QR code inside each book for a <span className="nowrap">Korean–English</span> <span className="nowrap">read-along video</span>.
                 </div>
               </li>
             </ol>
@@ -220,7 +221,7 @@ export function Home() {
                   {p.ko}
                 </span>
                 <h3>{p.title}</h3>
-                <p>{p.text}</p>
+                <p><Phrase text={p.text} /></p>
               </Reveal>
             ))}
           </ul>
@@ -235,7 +236,7 @@ export function Home() {
             <div>
               <p className="eyebrow">Meet the author</p>
               <h2 id="author-heading" className="author-teaser__name">{author.name}</h2>
-              <p>{author.shortIntro}</p>
+              <p><Phrase text={author.shortIntro} /></p>
               <Link to="/about" className="text-link">
                 Read more about Eunyoung <ArrowIcon size={16} />
               </Link>
@@ -252,7 +253,7 @@ export function Home() {
             <p className="eyebrow">Keep the words going</p>
             <h2 id="social-heading" className="section__title">Learn along with us</h2>
             <p className="section__lede">
-              Watch the read-along videos, practise pronunciation together and follow along for new books as the series grows.
+              Watch the <span className="nowrap">read-along</span> videos, practice pronunciation together and follow along for new books as the series grows.
             </p>
             <SocialLinks variant="pill" />
           </Reveal>
