@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import type { Book } from '../data/books';
 import { ExternalIcon } from './Icons';
+import { Phrase } from './Phrase';
 
 export function BookCard({ book }: { book: Book }) {
   const style = { '--accent': book.accent, '--tint': book.tint } as CSSProperties;
@@ -28,7 +29,7 @@ export function BookCard({ book }: { book: Book }) {
           {book.title}
           {book.koreanTitle && <span lang="ko" className="book__title-ko">{book.koreanTitle}</span>}
         </h3>
-        <p className="book__desc">{book.description}</p>
+        <p className="book__desc"><Phrase text={book.description} /></p>
         <ul className="book__words" aria-label={`Sample words from ${book.title}`}>
           {book.sampleWords.map((w) => (
             <li key={w.ko}>

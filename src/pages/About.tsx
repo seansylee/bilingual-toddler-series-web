@@ -6,6 +6,7 @@ import { AuthorPortrait } from '../components/AuthorPortrait';
 import { SocialLinks } from '../components/SocialLinks';
 import { ArrowIcon, Blob } from '../components/Icons';
 import { Reveal } from '../components/Reveal';
+import { Phrase } from '../components/Phrase';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 
 export function About() {
@@ -28,7 +29,7 @@ export function About() {
             <p className="about-hero__role">Author of the {site.brand}</p>
             <div className="prose">
               {author.bio.map((p) => (
-                <p key={p}>{p}</p>
+                <p key={p}><Phrase text={p} /></p>
               ))}
             </div>
             <SocialLinks variant="pill" className="about-hero__social" />
@@ -43,12 +44,12 @@ export function About() {
             <h2 id="story-heading" className="section__title">Why the Bilingual Toddler Series?</h2>
             <div className="prose">
               {author.inspiration.map((p) => (
-                <p key={p}>{p}</p>
+                <p key={p}><Phrase text={p} /></p>
               ))}
             </div>
           </Reveal>
           <Reveal className="about-story__art" delay={100}>
-            <img src={home.illustration} alt="Illustration from My Home: a cut-away view of a cosy house with two children waving outside." width={1100} height={694} loading="lazy" />
+            <img src={home.illustration} alt="Illustration from My Home: a cut-away view of a cozy house with two children waving outside." width={1100} height={694} loading="lazy" />
           </Reveal>
         </div>
       </section>

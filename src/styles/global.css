@@ -83,7 +83,8 @@ h3 {
   text-wrap: balance;
 }
 
-p {
+p,
+li {
   margin: 0;
   text-wrap: pretty;
 }
@@ -508,7 +509,13 @@ body {
   align-items: center;
 }
 .hero .eyebrow {
-  flex-wrap: wrap;
+  display: block;
+  line-height: 1.6;
+  text-wrap: balance;
+}
+.hero__eyebrow-mark {
+  white-space: nowrap;
+  margin-right: 0.6em;
 }
 .hero__title {
   font-size: clamp(2.6rem, 6.4vw, 4.25rem);
@@ -832,6 +839,9 @@ body {
   display: flex;
   gap: 16px;
   align-items: flex-start;
+}
+.steps li > div {
+  text-wrap: pretty;
 }
 .steps strong {
   color: var(--ink);
@@ -1265,7 +1275,8 @@ body {
 }
 @media (min-width: 760px) {
   .footer__grid {
-    grid-template-columns: 1.6fr 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    column-gap: clamp(40px, 7vw, 96px);
   }
 }
 
