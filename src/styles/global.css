@@ -967,6 +967,17 @@ body {
   border-radius: 999px;
   font-weight: 800;
 }
+.pillar__en {
+  font-weight: 700;
+  color: var(--muted);
+}
+.mission__outro {
+  max-width: 640px;
+  margin: clamp(40px, 5vw, 64px) auto 0;
+  text-align: center;
+  font-size: 1.125rem;
+  color: var(--muted);
+}
 .pillar__dot {
   width: 8px;
   height: 8px;

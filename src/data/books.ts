@@ -72,9 +72,9 @@ export const books: Book[] = [
       'A room-by-room tour of the house in 36 words. Little ones go from the front door and shoe cabinet to the living room, bedroom, kitchen and bathroom, naming everyday things like 소파, 침대 and 숟가락 along the way.',
     wordCount: 36,
     sampleWords: [
-      { ko: '집', romanized: 'jip', en: 'House' },
       { ko: '소파', romanized: 'sopa', en: 'Sofa' },
       { ko: '침대', romanized: 'chimdae', en: 'Bed' },
+      { ko: '숟가락', romanized: 'sutgarak', en: 'Spoon' },
     ],
     cover: homeCover,
     illustration: homeArt,
@@ -89,12 +89,12 @@ export const books: Book[] = [
     title: 'My Body',
     subtitle: 'Korean-English',
     description:
-      'From 머리 (head) all the way down to 발가락 (toes), 27 words for naming the body. Point, touch and say each one together — it makes a natural game for bath time, getting dressed or a quick wiggle break.',
+      'From 머리 and 눈 all the way down to 발가락, 27 words for naming the body. Point, touch and say each one together — it makes a natural game for bath time, getting dressed or a quick wiggle break.',
     wordCount: 27,
     sampleWords: [
+      { ko: '머리', romanized: 'meori', en: 'Head' },
       { ko: '눈', romanized: 'nun', en: 'Eye' },
-      { ko: '코', romanized: 'ko', en: 'Nose' },
-      { ko: '입', romanized: 'ip', en: 'Mouth' },
+      { ko: '발가락', romanized: 'balgarak', en: 'Toes' },
     ],
     cover: bodyCover,
     illustration: bodyArt,
@@ -109,12 +109,12 @@ export const books: Book[] = [
     title: 'My Clothes',
     subtitle: 'Korean-English',
     description:
-      'Twenty-three words to say while getting dressed, from T-shirts and 청바지 (jeans) to 장화 (rain boots), 잠옷 (pajamas) and 수영복 (a swimsuit).',
+      'Twenty-three words for what little ones wear, from 청바지 for everyday play to 장화 for splashing in puddles and 잠옷 for getting cozy at bedtime. Say the words together as your little one gets dressed.',
     wordCount: 23,
     sampleWords: [
-      { ko: '양말', romanized: 'yangmal', en: 'Socks' },
-      { ko: '모자', romanized: 'moja', en: 'Hat' },
+      { ko: '청바지', romanized: 'cheongbaji', en: 'Jeans' },
       { ko: '장화', romanized: 'janghwa', en: 'Rain boots' },
+      { ko: '잠옷', romanized: 'jamot', en: 'Pajamas' },
     ],
     cover: clothesCover,
     illustration: clothesArt,

@@ -17,14 +17,12 @@ npm run lint
 | --- | --- |
 | Brand name, tagline, Amazon storefront, contact email, social links | `src/config/site.ts` |
 | Books (titles, descriptions, sample words, Amazon links, colours) | `src/data/books.ts` |
-| Author bio, inspiration copy, photo | `src/data/author.ts` |
+| Author bio, story behind the books, photo | `src/data/author.ts` |
 | Colours, type, spacing | CSS variables at the top of `src/styles/global.css` |
 
 ### Placeholders to replace before launch
 
-- **Instagram**: set `url` and `handle` in `src/config/site.ts`. While `url` is `null`, the icon appears greyed out and labelled "coming soon" instead of linking anywhere.
 - **Author photo**: put the image in `src/assets/`, import it in `src/data/author.ts`, and set it as `photo`.
-- **Author bio and inspiration**: the copy in `src/data/author.ts` is a neutral placeholder.
 - **Korean titles**: the printed books carry English titles only. If you want Korean titles shown, add an optional `koreanTitle` to each book.
 
 ## Assets

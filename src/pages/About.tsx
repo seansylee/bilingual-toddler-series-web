@@ -41,7 +41,7 @@ export function About() {
         <div className="container about-story__grid">
           <Reveal>
             <p className="eyebrow">The inspiration</p>
-            <h2 id="story-heading" className="section__title">Why the Bilingual Toddler Series?</h2>
+            <h2 id="story-heading" className="section__title">The Story Behind the Books</h2>
             <div className="prose">
               {author.inspiration.map((p) => (
                 <p key={p}><Phrase text={p} /></p>

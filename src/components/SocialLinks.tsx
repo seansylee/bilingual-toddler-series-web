@@ -1,7 +1,7 @@
 import { site, type SocialLink } from '../config/site';
-import { InstagramIcon, YouTubeIcon } from './Icons';
+import { YouTubeIcon } from './Icons';
 
-const icons = { youtube: YouTubeIcon, instagram: InstagramIcon } as const;
+const icons = { youtube: YouTubeIcon } as const;
 
 interface Props {
   variant?: 'icon' | 'pill';

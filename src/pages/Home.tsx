@@ -21,32 +21,36 @@ const floatingWords = [
 
 const pillars = [
   {
-    title: 'Korean made approachable',
-    text: 'One word, one picture on every page. Short, clear and easy for small hands and short attention spans.',
+    ko: '첫걸음',
+    en: 'First steps',
+    title: 'Start with what they know',
+    text: 'Open My Clothes to the hat. Your little one already knows what it is. Now you have a Korean word to try together: 모자.',
     color: family.tint,
     accent: family.accent,
-    ko: '쉽게',
   },
   {
-    title: 'Read together, in either language',
-    text: 'Romanization under each Korean word means any grown-up can join in, fluent or just starting out.',
+    ko: '함께',
+    en: 'Together',
+    title: 'Learn alongside your child',
+    text: 'Curious how 모자 sounds? Scan the QR code in the book, listen to the read-along, and say it together. If you’re learning Korean too, you get to discover the word right alongside your child.',
     color: home.tint,
     accent: home.accent,
-    ko: '함께',
   },
   {
-    title: 'Celebrate where you come from',
-    text: 'Everyday Korean words for family, home and daily life help keep a heritage language part of the day.',
+    ko: '나눔',
+    en: 'Sharing',
+    title: 'Share a word with someone you love',
+    text: 'Let your little one pick their favorite word from the book and show the picture to someone they love. They can teach them 모자 and invite them to say it too.',
     color: body.tint,
     accent: body.accent,
-    ko: '우리말',
   },
   {
-    title: 'Little moments that add up',
-    text: 'A page at bedtime, a word while getting dressed. Small, cozy routines are how first words stick.',
+    ko: '매일',
+    en: 'Every day',
+    title: 'Find the word off the page',
+    text: 'The next time you’re heading out, hold up their hat and say 모자. One day, they might spot it by the door and say it before you do.',
     color: clothes.tint,
     accent: clothes.accent,
-    ko: '매일',
   },
 ];
 
@@ -69,8 +73,9 @@ export function Home() {
               <span className="hero__title-accent">Big connections.</span>
             </h1>
             <p className="hero__lede">
-              Help little learners discover Korean, celebrate their heritage and connect with the people they love,{' '}
-              <span className="nowrap">one page at a time.</span>
+              Discover everyday Korean words with your little one. Whether Korean is part of your family’s story or something
+              you’re curious about, these books help you learn together and give little ones new ways to connect with the
+              people they love, <span className="nowrap">one page at a time.</span>
             </p>
             <div className="hero__actions">
               <Link to="/#books" className="btn btn--primary btn--lg">
@@ -164,7 +169,7 @@ export function Home() {
               <li>
                 <span className="steps__n" style={{ background: home.tint, color: '#2F7C7A' }}>2</span>
                 <div>
-                  <strong>Say it</strong> — the Korean word in big, friendly Hangul, with <span className="nowrap">romanization underneath</span>.
+                  <strong>Say it</strong> — the Korean word in big, friendly Hangeul, with <span className="nowrap">romanization underneath</span>.
                 </div>
               </li>
               <li>
@@ -208,23 +213,28 @@ export function Home() {
                 Growing up bilingual, <span className="nowrap">one word at a time</span>
               </h2>
               <p className="section__lede">
-                The Bilingual Toddler Series is for families who want Korean to feel like part of everyday life: something warm and
-                familiar that you share, not a lesson. Each book is a small, joyful way to say “this is ours, too.”
+                Sometimes Korean starts with something as ordinary as the hat by the door. Here’s how one word from My Clothes can
+                become part of your day together.
               </p>
             </Reveal>
           </div>
           <ul className="pillars">
             {pillars.map((p, i) => (
               <Reveal as="li" key={p.title} className="pillar" delay={i * 70}>
-                <span className="pillar__ko" lang="ko" style={{ background: p.color, color: 'var(--ink)' }}>
+                <span className="pillar__ko" style={{ background: p.color, color: 'var(--ink)' }}>
                   <span className="pillar__dot" style={{ background: p.accent }} />
-                  {p.ko}
+                  <span lang="ko">{p.ko}</span>
+                  <span className="pillar__en">— {p.en}</span>
                 </span>
                 <h3>{p.title}</h3>
                 <p><Phrase text={p.text} /></p>
               </Reveal>
             ))}
           </ul>
+          <Reveal as="p" className="mission__outro">
+            All four books follow the same simple rhythm. Pick the one your little one would be most excited to open, then build on
+            what feels familiar as you explore family, home, body and clothes.
+          </Reveal>
         </div>
       </section>
 
@@ -238,7 +248,7 @@ export function Home() {
               <h2 id="author-heading" className="author-teaser__name">{author.name}</h2>
               <p><Phrase text={author.shortIntro} /></p>
               <Link to="/about" className="text-link">
-                Read more about Eunyoung <ArrowIcon size={16} />
+                Read the story behind the books <ArrowIcon size={16} />
               </Link>
             </div>
           </Reveal>

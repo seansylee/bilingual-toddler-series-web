@@ -3,7 +3,7 @@
  */
 
 export interface SocialLink {
-  id: 'youtube' | 'instagram';
+  id: 'youtube';
   label: string;
   /** Set to `null` while an account is not yet available — the link renders as "coming soon". */
   url: string | null;
@@ -24,13 +24,6 @@ export const site = {
       label: 'YouTube',
       url: 'https://www.youtube.com/@BilingualToddlerSeries',
       handle: '@BilingualToddlerSeries',
-    },
-    {
-      id: 'instagram',
-      label: 'Instagram',
-      // TODO: add the Instagram profile URL and handle once the account is live.
-      url: null,
-      handle: null,
     },
   ] satisfies SocialLink[],
 } as const;
