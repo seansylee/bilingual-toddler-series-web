@@ -32,15 +32,15 @@ const pillars = [
     ko: '함께',
     en: 'Together',
     title: 'Learn alongside your child',
-    text: 'Curious how 모자 sounds? Scan the QR code in the book, listen to the read-along, and say it together. If you’re learning Korean too, you get to discover the word right alongside your child.',
+    text: 'New to Korean, too? Scan the QR code and listen to how 모자 sounds. Then try saying it together.',
     color: home.tint,
     accent: home.accent,
   },
   {
     ko: '나눔',
     en: 'Sharing',
-    title: 'Share a word with someone you love',
-    text: 'Let your little one pick their favorite word from the book and show the picture to someone they love. They can teach them 모자 and invite them to say it too.',
+    title: 'Share a word with someone they love',
+    text: 'Let your little one show the hat picture to someone they love. They can teach them 모자 and invite them to say it too.',
     color: body.tint,
     accent: body.accent,
   },
@@ -48,7 +48,7 @@ const pillars = [
     ko: '매일',
     en: 'Every day',
     title: 'Find the word off the page',
-    text: 'The next time you’re heading out, hold up their hat and say 모자. One day, they might spot it by the door and say it before you do.',
+    text: 'The next time you’re heading out, hold up their hat and say 모자. One day, they might spot it by the door and say it before you do!',
     color: clothes.tint,
     accent: clothes.accent,
   },
@@ -158,30 +158,33 @@ export function Home() {
           <Reveal className="inside__copy">
             <p className="eyebrow">A peek inside</p>
             <h2 id="inside-heading" className="section__title">One word. One picture. Two languages.</h2>
-            <p className="section__lede">Every page follows the same gentle rhythm, so little ones know what comes next.</p>
+            <p className="section__lede">
+              Start with whichever book your little one is most excited to open: My Family, My Home, My Body, or My Clothes.
+              All four follow the same simple rhythm, so little ones know what comes next.
+            </p>
             <ol className="steps">
               <li>
                 <span className="steps__n" style={{ background: family.tint, color: '#B45A3F' }}>1</span>
                 <div>
-                  <strong>See it</strong> — a clear photo of something from everyday life.
+                  <strong>See it.</strong> Look at a clear photo of something from your child’s everyday world.
                 </div>
               </li>
               <li>
                 <span className="steps__n" style={{ background: home.tint, color: '#2F7C7A' }}>2</span>
                 <div>
-                  <strong>Say it</strong> — the Korean word in big, friendly Hangeul, with <span className="nowrap">romanization underneath</span>.
+                  <strong>Say it in Korean.</strong> Try the Korean word, printed in large Hangeul with <span className="nowrap">romanization underneath</span>.
                 </div>
               </li>
               <li>
                 <span className="steps__n" style={{ background: body.tint, color: '#94640F' }}>3</span>
                 <div>
-                  <strong>Share it</strong> — the English meaning, so the whole family can read along.
+                  <strong>Read it in English.</strong> See what the Korean word means in English.
                 </div>
               </li>
               <li>
                 <span className="steps__n" style={{ background: clothes.tint, color: '#1F7593' }}>4</span>
                 <div>
-                  <strong>Hear it</strong> — scan the QR code inside each book for a <span className="nowrap">Korean–English</span> <span className="nowrap">read-along video</span>.
+                  <strong>Hear it.</strong> Scan the QR code inside the book to watch the <span className="nowrap">Korean–English</span> <span className="nowrap">read-along</span>.
                 </div>
               </li>
             </ol>
@@ -204,8 +207,8 @@ export function Home() {
         <div className="container">
           <div className="mission__head">
             <Reveal className="mission__art">
-              <Blob className="mission__blob" color={body.tint} variant={1} />
-              <img src={body.illustration} alt="Illustration from My Body: two children stretching their arms out wide on the grass." width={965} height={797} loading="lazy" />
+              <Blob className="mission__blob" color={clothes.tint} variant={1} />
+              <img src={clothes.illustration} alt="Illustration from My Clothes: two children beside a clothes rack, the girl in rain boots holding a cap." width={1100} height={731} loading="lazy" />
             </Reveal>
             <Reveal className="mission__copy">
               <p className="eyebrow">Why the series</p>
@@ -213,8 +216,8 @@ export function Home() {
                 Growing up bilingual, <span className="nowrap">one word at a time</span>
               </h2>
               <p className="section__lede">
-                Sometimes Korean starts with something as ordinary as the hat by the door. Here’s how one word from My Clothes can
-                become part of your day together.
+                Sometimes learning Korean starts with something as ordinary as the hat by the door. Here’s how one word from My
+                Clothes can become part of your day together.
               </p>
             </Reveal>
           </div>
@@ -231,10 +234,6 @@ export function Home() {
               </Reveal>
             ))}
           </ul>
-          <Reveal as="p" className="mission__outro">
-            All four books follow the same simple rhythm. Pick the one your little one would be most excited to open, then build on
-            what feels familiar as you explore family, home, body and clothes.
-          </Reveal>
         </div>
       </section>
 
@@ -248,7 +247,7 @@ export function Home() {
               <h2 id="author-heading" className="author-teaser__name">{author.name}</h2>
               <p><Phrase text={author.shortIntro} /></p>
               <Link to="/about" className="text-link">
-                Read the story behind the books <ArrowIcon size={16} />
+                <span>Read the story behind <span className="nowrap">the books</span></span> <ArrowIcon size={16} />
               </Link>
             </div>
           </Reveal>
@@ -258,7 +257,7 @@ export function Home() {
       {/* ───────────── Social ───────────── */}
       <section className="section social-cta" aria-labelledby="social-heading">
         <div className="container social-cta__inner">
-          <img className="social-cta__art" src={clothes.illustration} alt="" width={1100} height={731} loading="lazy" />
+          <img className="social-cta__art" src={body.illustration} alt="" width={965} height={797} loading="lazy" />
           <Reveal className="social-cta__copy">
             <p className="eyebrow">Keep the words going</p>
             <h2 id="social-heading" className="section__title">Learn along with us</h2>

@@ -9,15 +9,15 @@ export const author = {
   photo: null as string | null,
   /** Shown in the "Meet the author" teaser on the home page. */
   shortIntro:
-    'I’m a bilingual mom who loves learning languages. A trip to Japan showed me how a few words in someone’s language can bring you closer. I made these books so my little ones could discover that joy, and I wanted to share it with other families, too.',
+    'I’m a bilingual mom who loves learning languages. One of my favorite things about learning a language is how even a few words can bring you a little closer to someone. I made these Korean–English books so my kids could discover that joy of connection, and I’m excited to share it with your family, too.',
   /** Shown under the name on the About page. */
   bio: [
-    'I create Korean–English picture books and read-along videos for little ones and the grown-ups who read with them.',
+    'I’m a bilingual mom and the creator of the Bilingual Toddler Series, a collection of Korean–English picture books with read-along videos for little ones and their grown-ups.',
   ],
   /** "The Story Behind the Books" on the About page. */
   inspiration: [
-    'I studied Japanese in high school and college. When I traveled to Japan, I remember how different it felt to speak with people in their own language. Even a simple conversation made me feel closer to the people I met. Learning Japanese also gave me a glimpse into the culture through everyday things, like how people greet each other and the words they use to show respect.',
-    'Years later, I’m brushing up on my Japanese and looking forward to taking my kids to Japan someday. I’m also excited to take them back to Korea. They’ve learned a little more Korean since our first trip, and I can’t wait to see which words they recognize and which ones they feel ready to try. I’d love for them to feel what I did in Japan, when a few words helped me connect with someone and see a little more of their world.',
-    'That’s why I want to explore different languages with my kids, and Korean felt like a natural place to start. I made these Korean–English books for us to read together, beginning with words for the people and things they already knew and loved. Now I get to share the books with other families. I hope they bring you and your little ones the same joy I’ve found in learning languages and seeing where a few words can take you.',
+    'I’ve always loved learning languages. There’s a little thrill in saying something in someone’s language and seeing their face light up. To me, that’s the power of language. It connects people. And the more I learn, the more I get to see someone else’s world. Even everyday words can tell you something about what people value, how they show they care, and how they see things. I want my kids to know the joy of discovering that for themselves.',
+    'My kids know a little more Korean now than they did on our first trip to Korea. When we go back, I can’t wait to see what they notice. Maybe they’ll recognize a word they hear in a shop or feel ready to say 안녕하세요 (hello) to someone on their own. I love imagining how small moments like these might help them connect with someone new and change the way they experience Korea. I’m excited to share those moments with them.',
+    'That’s why I made these books, starting with words for the people and things my kids already knew and loved. A word we read together today might be one they recognize or use in a conversation tomorrow. I hope you have fun discovering where a few words can take you and who they might bring you closer to.',
   ],
 };

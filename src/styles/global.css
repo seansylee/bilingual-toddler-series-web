@@ -971,13 +971,6 @@ body {
   font-weight: 700;
   color: var(--muted);
 }
-.mission__outro {
-  max-width: 640px;
-  margin: clamp(40px, 5vw, 64px) auto 0;
-  text-align: center;
-  font-size: 1.125rem;
-  color: var(--muted);
-}
 .pillar__dot {
   width: 8px;
   height: 8px;
@@ -1065,7 +1058,7 @@ body {
 }
 .social-cta__art {
   width: 100%;
-  max-width: 520px;
+  max-width: 420px;
   margin-inline: auto;
 }
 .social-cta__copy .social {
@@ -1117,12 +1110,8 @@ body {
   color: var(--muted);
   margin-top: 8px;
 }
-.about-hero__role {
-  margin: 10px 0 24px;
-  font-weight: 800;
-  color: var(--coral-deep);
-}
 .about-hero .prose {
+  margin-top: 24px;
   font-size: 1.125rem;
   max-width: 36em;
 }

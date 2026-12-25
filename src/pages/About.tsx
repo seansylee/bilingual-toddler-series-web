@@ -26,7 +26,6 @@ export function About() {
               {author.name}
               {author.nameKo && <span lang="ko" className="about-hero__ko">{author.nameKo}</span>}
             </h1>
-            <p className="about-hero__role">Author of the {site.brand}</p>
             <div className="prose">
               {author.bio.map((p) => (
                 <p key={p}><Phrase text={p} /></p>
